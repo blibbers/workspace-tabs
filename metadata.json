@@ -1,0 +1,9 @@
+{
+  "uuid": "workspace-tabs@blibbers",
+  "name": "Workspace Tabs",
+  "description": "Clickable tabs in the top panel showing all windows on the active workspace. Workspace-aware, per-monitor.",
+  "version": 1,
+  "shell-version": ["49"],
+  "url": "",
+  "settings-schema": ""
+}

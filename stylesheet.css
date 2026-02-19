@@ -1,0 +1,82 @@
+/* ── Top-level bar (per-monitor chrome) ───────────────── */
+.wst-bar {
+  background-color: #1a1a2e;
+  height: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.wst-scroll {
+  -st-hfade-offset: 80px;
+}
+
+/* ── Tabs container ───────────────────────────────────── */
+.wst-tabs-box {
+  spacing: 2px;
+  padding: 0 6px;
+}
+
+/* ── Workspace number chip ────────────────────────────── */
+.wst-ws-chip {
+  font-weight: bold;
+  font-size: 11px;
+  color: #78aeef;
+  padding: 2px 8px;
+  margin: 3px 4px 3px 2px;
+  border-radius: 4px;
+  background-color: rgba(120, 174, 239, 0.12);
+}
+
+/* ── Individual tab ───────────────────────────────────── */
+.wst-tab {
+  border-radius: 5px;
+  padding: 2px 10px;
+  margin: 2px 1px;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  transition-duration: 120ms;
+  border: 1px solid transparent;
+}
+
+.wst-tab:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.wst-tab.active {
+  background-color: rgba(120, 174, 237, 0.22);
+  color: #ffffff;
+  border-color: rgba(120, 174, 237, 0.35);
+}
+
+.wst-tab.active:hover {
+  background-color: rgba(120, 174, 237, 0.30);
+}
+
+.wst-tab.minimized {
+  color: rgba(255, 255, 255, 0.35);
+  font-style: italic;
+}
+
+/* ── Tab inner layout ─────────────────────────────────── */
+.wst-tab-inner {
+  spacing: 5px;
+}
+
+/* ── Tab icon ─────────────────────────────────────────── */
+.wst-tab-icon {
+  icon-size: 16px;
+}
+
+/* ── Tab label ────────────────────────────────────────── */
+.wst-tab-label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ── Empty workspace message ──────────────────────────── */
+.wst-empty {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 11px;
+  font-style: italic;
+  padding: 0 6px;
+}
